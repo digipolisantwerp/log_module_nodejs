@@ -46,7 +46,7 @@ $ yarn add @digipolis/log
 | :---                        | :---                                                     | :---                                                             |
 | ***type*** *(optional)*     | Set logging mode                                         | **log** (default) / **json** / **text** / **silent**             |
 | ***override*** *(optional)* | Set to override given console (default)                  | **true** / **false** (default)                                   |
-| ***level*** *(optional)*    | Set the log level (given level and higher will be logged | **debug** (default) / **info** / **log** / **warn** / **error**  |
+| ***level*** *(optional)*    | Set the log level (given level and higher will be logged) | **debug** (default) / **info** / **log** / **warn** / **error**  |
 
 ## Examples
 
@@ -109,7 +109,7 @@ type: 'error' -> {"message":"error","timestamp":"2021-12-01T09:45:56.515Z","type
 ```javascript
 const digipolisLogger = require('@digipolis/log');
 
-digipolisLogger((console, {
+digipolisLogger(console, {
   type: 'text', // log(default) | json | text
   override: true, // false(default) | true
 });
@@ -120,7 +120,7 @@ console.log('hello');
 type: 'text' -> INFO: 2021-12-01T09:43:19.173Z hello
 */
 
-digipolisLogger((console, {
+digipolisLogger(console, {
   type: 'json', // log(default) | json | text
   override: true, // false(default) | true
 });
@@ -136,7 +136,7 @@ type: 'json' -> {
 }
 */
 
-digipolisLogger((console, {
+digipolisLogger(console, {
   type: 'log', // log(default) | json | text
   override: true, // false(default) | true
 });
@@ -244,7 +244,7 @@ for versioning. For the released version check changelog / tags
 
 Pull requests are always welcome, however keep the following things in mind:
 
-- New features (both breaking and non-breaking) should always be discussed with the [repo's owner](#support). If possible, please open an issue first to discuss what you would like to change.
+- New features (both breaking and non-breaking) should always be discussed with the repo's owner. If possible, please open an issue first to discuss what you would like to change.
 - Fork this repo and issue your fix or new feature via a pull request.
 - Please make sure to update tests as appropriate. Also check possible linting errors and update the CHANGELOG if applicable.
 
@@ -256,4 +256,4 @@ See also the list of [contributors](https://github.com/digipolisantwerp/log_modu
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
