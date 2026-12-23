@@ -7,11 +7,15 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 [Unreleased]: https://github.com/digipolisantwerp/authz_module_nodejs/compare/v0.0.4...HEAD
 ## [Unreleased] - yyyy-mm-dd
 
+[1.1.4]: https://github.com/digipolisantwerp/log_module_nodejs/tree/v1.1.4
+## [1.1.4] - 2026-12-23
+
+- docs: fix typos and dead links in README
+
 [1.1.3]: https://github.com/digipolisantwerp/log_module_nodejs/tree/v1.1.3
 ## [1.1.3] - 2026-12-23
 
 - chore: fix vulnerable dev dependencies (`npm audit fix`)
-- docs: fix typos and dead links in README
 
 [1.1.2]: https://github.com/digipolisantwerp/log_module_nodejs/tree/v1.1.2
 ## [1.1.2] - 2026-07-07
